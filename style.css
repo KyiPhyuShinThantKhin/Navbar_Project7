@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@media only screen and (max-width: 600px){
+    [class*="col-"]{
+        width: 100%;
+    }
+}
+
+body{
+    background: linear-gradient(80deg, rgb(134, 134, 151), rgb(238, 219, 203)100%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    background: linear-gradient(120deg) rgb(72, 72, 137) rgb(209, 154, 154);
+    box-shadow: 0 8px 32px 0 rgba(97, 96, 135, 0.57);
+    backdrop-filter: blur(8.5px);
+    padding: 25px !important;
+    margin: 20px 30px;
+    border-radius: 30px;
+    opacity: 1;
+    display: flex;
+
+}
+
+
+.nav-link{
+    color: rgb(120, 120, 177) !important;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+.navbar-brand{
+    color: rgb(120, 120, 177) !important;font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+img{
+    width: 300px;
+    margin-left: 48px;
+    margin-top: 20px;
+    border-radius: 20px;
+   /* box-shadow: 0 2px 12px 0 rgba(97, 96, 135, 0.57);*/
+}
+main{
+    width:400px;
+    height: 400px;
+    background-color: rgb(249, 252, 254);
+    border-radius: 30px;
+    /*margin-left: 30px;*/
+    box-shadow: 0 8px 32px 0 rgba(97, 96, 135, 0.57);
+    margin-bottom: 30px;
+   
+}
+h1, p{
+    text-align: center;
+    color: rgb(120, 120, 177) !important;
+   font-family: Georgia, Times, 'Times New Roman', serif;
+}
+p{
+    padding-bottom: 10px;
+   
+}
+
+.loaf1, .loaf2, .loaf3{
+    margin-left: 40%;
+}
+
+.loaf4, .loaf5, .loaf6{
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+   /* .loaf7, .loaf8, .loaf9{
+margin-left: 20%;
+}*/
+
+.loaf{
+    margin-inline-end: 20px;
+}
+/*footer{
+    background-color: white;
+    height: 80px;
+    padding: 20px;
+    border-radius: 20px; 
+    text-align: center;
+    color: rgb(120, 120, 177) !important;
+   font-family: Georgia, Times, 'Times New Roman', serif;
+}
+.badloaf{
+    padding-top: 25px !important;
+    padding-left: 50%;
+}
+
+.nav-toggler :hover{
+color:  rgb(120, 120, 177);
+}*/
+
+.footer{
+    background-color: rgb(244, 241, 244);
+    color: rgb(120, 120, 177);
+}
+.fluffy{
+    color: rgb(120, 120, 177)  !important;
+}
+i{
+    color: rgb(120, 120, 177);
+}
+
+h3{
+    color: rgb(120, 120, 177)  !important;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+}
+h2 {
+    color: white  !important;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    text-shadow: 30px   !important;
+}
+.card{
+    border-radius: 40px;
+}
+.btn{
+   color: white  !important;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+}
+.btn-primary{
+    background-color: rgb(120, 120, 177)  !important;
+}
+
+.puffy{
+    color: white  !important;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    text-shadow: 30px   !important;
+}
+
+.logo{
+    border-radius: 30%;
+    height: 80px;
+    width: 80px;
+    margin: 0;
+    margin-right: 20px;
+}

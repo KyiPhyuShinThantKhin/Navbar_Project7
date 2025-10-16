@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: rgb(182, 182, 154);
+    margin: 20px;
+    border-radius: 50px;
+    box-shadow: 0 10px 15px 0 rgba(154, 153, 183, 0.57);
+}
+
+.nav-link{
+    color: white !important;
+}
+
+.dropdown-item{
+    color: rgb(182, 182, 154) !important;
+}
+
+.logo{
+    height: 80px;
+    border-radius: 50%;
+    border: 4px dotted white;
+}
+.footer{
+    background-color: rgb(182, 182, 154);
+    margin: 20px;
+    border-radius: 50px;
+    box-shadow: 0 10px 15px 0 rgba(154, 153, 183, 0.57);
+}
+
+.bg-img{
+    background: url('../images/bgimg.jpeg') center/cover no-repeat !important;
+    min-height: 70vh;
+}
+
+.position-relative{
+    padding-top: 90px;
+}
+
+.btn{
+    background-color:  rgb(182, 182, 154) !important;
+    color:  rgb(83, 77, 63) !important;
+}
+
+h1, p{
+    color:  rgb(83, 77, 63) !important;
+    text-shadow: 40px !important;
+
+}
